@@ -16,7 +16,7 @@ No code yet. Apart from this README, the repo holds only shared setup files, suc
 
 ### Planned
 
-An agent that finds steps which lead to the same shape, so that a person can edit them. This is [out of scope for now](https://github.com/YuvrajGupta1808/paramorph-studio/blob/develop/docs/product-requirements.md#out-of-scope-for-now), and it is not planned for any version yet. Paramorph will first change the shape of an imported part without giving it editable steps.
+The goal is an agent that finds steps which lead to the same shape, so that a person can edit them. It is [out of scope for now](https://github.com/YuvrajGupta1808/paramorph-studio/blob/develop/docs/product-requirements.md#out-of-scope-for-now), so it belongs to no version yet. Paramorph will first change the shape of an imported part without giving it editable steps.
 
 ## Run and test
 
@@ -24,7 +24,7 @@ There is nothing to run or test yet. The first code brings its build and test co
 
 ## How it fits with the other repos
 
-None of these connections exists yet. This is the plan:
+None of these connections exists yet. This is the goal:
 
 - [app](https://github.com/YuvrajGupta1808/paramorph-app): where people open the file and edit the steps.
 - [core](https://github.com/YuvrajGupta1808/paramorph-core): the connection to the app, the AI client and the retry loop.
